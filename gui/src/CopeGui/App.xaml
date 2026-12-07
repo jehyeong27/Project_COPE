@@ -1,0 +1,14 @@
+<!-- App.xaml: 애플리케이션 전체(프로세스 단위)를 나타내는 객체의 선언부 -->
+<Application x:Class="CopeGui.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="MainWindow.xaml">
+    <!-- x:Class    : 이 XAML이 App.xaml.cs의 partial class CopeGui.App 과 합쳐져 하나의 클래스가 됨 -->
+    <!-- xmlns      : WPF 기본 컨트롤(Button, Grid…)을 태그 이름으로 쓸 수 있게 해주는 네임스페이스 -->
+    <!-- xmlns:x    : x:Name, x:Class 같은 XAML 언어 자체의 키워드용 네임스페이스 -->
+    <!-- StartupUri : 앱이 시작되면 자동으로 MainWindow를 생성해 띄움 (Main 함수는 빌드 시 자동 생성) -->
+
+    <Application.Resources>
+        <!-- 앱 전역에서 공유할 스타일/브러시 등을 여기에 둠 (지금은 비어 있음) -->
+    </Application.Resources>
+</Application>

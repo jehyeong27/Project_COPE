@@ -19,6 +19,8 @@ extern "C" {
 
 // Returns the core library version string, e.g. "0.1.0"
 COPE_API const char* cope_version(void);
+// 숫자 목록(pixels)을 그 자리에서 흑백으로 바꾼다. length = 숫자 개수
+COPE_API void cope_grayscale_bgra(unsigned char* pixels, int length);
 
 #ifdef __cplusplus
 }
